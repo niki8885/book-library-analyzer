@@ -1,0 +1,29 @@
+{
+  "name": "book-library-analyzer",
+  "displayName": "Book Library Analyzer & Organizer",
+  "description": "Four skills for managing a personal library of ebooks, audiobooks, and scientific papers: analyze for recommendations, organize with custom naming and folder rules, import new arrivals into an existing library, and catalog scientific papers with DOI/CrossRef/Semantic Scholar enrichment.",
+  "version": "1.4.0",
+  "author": "Nikita Manaenkov",
+  "skills": [
+    {
+      "name": "book-library-analyzer",
+      "path": "skills/book-library-analyzer/SKILL.md",
+      "description": "Analyze a books/audiobooks folder: scan files and metadata, enrich each book with year/genre/tags/description/Goodreads rating, write library-catalog.md grouped by series, and help the user choose their next read."
+    },
+    {
+      "name": "book-library-organizer",
+      "path": "skills/book-library-organizer/SKILL.md",
+      "description": "Rename and reorganize a book/audiobook library: choose naming format, sort into folders, select catalog fields, export as Markdown/CSV/XLSX/SQLite, preview renames, execute with undo log. Saves library-rules.json and .library-index.json for fast incremental reruns."
+    },
+    {
+      "name": "book-library-import",
+      "path": "skills/book-library-import/SKILL.md",
+      "description": "Import new books from an unsorted folder into an existing organized library using saved rules. REQUIRES /book-library-organizer to have been run first. Detects duplicates, previews moves, updates all catalog formats and the index."
+    },
+    {
+      "name": "scientific-paper-organizer",
+      "path": "skills/scientific-paper-organizer/SKILL.md",
+      "description": "Organize scientific papers: scan PDFs to extract DOIs/arXiv IDs, enrich from CrossRef and Semantic Scholar (authors, journal, abstract, citations), rename and sort into folders, export paper-specific catalog as Markdown/CSV/XLSX/SQLite. Saves paper-rules.json and .paper-index.json separately from book rules."
+    }
+  ]
+}
